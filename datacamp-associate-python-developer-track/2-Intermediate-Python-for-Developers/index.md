@@ -11,4 +11,4 @@
 7. [Arbitrary arguments](./chapter-7.vtt)
 8. [Lambda functions](./chapter-8.vtt)
 9. [Introduction to errors](./chapter-9.vtt)
-10. [](./chapter-10.vtt)
+10. [Error handling](./chapter-10.vtt)
