@@ -1,0 +1,83 @@
+1. Docstrings
+00:00 - 00:18
+Custom functions, when designed well, can be fairly intuitive. But it's great to make things easy for ourselves and others to understand how to use our functions. With that in mind, let's look at one more important element of custom functions: docstrings.
+
+
+2. Docstrings
+00:18 - 00:45
+A docstring is a string, or block of text, used to describe what a function does. Docstrings are displayed, along with additional information, when we use the help function. Here, we see the docstring as part of the output of calling help on the round function. Docstrings are incredibly useful as they explain how to use functions.
+
+
+3. Accessing a docstring
+00:45 - 00:52
+So, we can get information about a function, including its docstring, by calling help.
+
+
+4. Accessing a docstring
+00:52 - 00:58
+However, if we just want the docstring, then we write the function name,
+
+
+5. Accessing a docstring
+00:58 - 01:00
+add a dot,
+
+
+6. Accessing a docstring
+01:00 - 01:02
+then two underscores.
+
+
+7. Accessing a docstring
+01:02 - 01:06
+We then write doc, representing the docstring,
+
+
+8. Accessing a docstring
+01:06 - 01:29
+and finish with two more underscores and a closing parenthesis. Two sets of double underscores are referred to as "dunder" in programming. In this case, we access the "dunder-doc" attribute of the round function. The output only shows the docstring without any additional information.
+
+
+9. Creating a docstring
+01:29 - 01:54
+Let's add a docstring to the average function that we created earlier. To add a docstring, we use triple quotation marks directly after defining the function. Here, we provide a brief description, which is known as a one-line docstring. Just like any other content within the function body, the docstring must be indented.
+
+
+10. Accessing the docstring
+01:54 - 02:01
+We can display our docstring by accessing the function's dunder-doc attribute as we did before!
+
+
+11. Updating a docstring
+02:01 - 02:23
+Because dunder-doc is an attribute of a function, we can modify a docstring by assigning a new value to it! Here, we assign the average function's docstring to a new sentence. If we call the `help()` function on our average again, we see the updated docstring.
+
+
+12. Multi-line docstring
+02:23 - 02:35
+We can also use a multi-line docstring to provide more information, which is useful if the function is more complex or has lots of arguments.
+
+
+13. Multi-line docstring
+02:35 - 02:45
+We keep the summary line at the start, leave a blank line, and then write Args, representing the function's arguments.
+
+
+14. Multi-line docstring
+02:45 - 02:59
+We then indent the next line and write the argument name, put its data type in brackets, and add a brief description. We can repeat this if we have more arguments.
+
+
+15. Multi-line docstring
+02:59 - 03:09
+We then write Returns, and again indent. Here, we describe the variable that is returned, including its data type.
+
+
+16. Accessing the docstring
+03:09 - 03:15
+Calling help shows our full docstring, including the blank line formatting.
+
+
+17. Let's practice!
+03:15 - 03:20
+Let's add docstrings to some functions!
